@@ -1,0 +1,708 @@
+
+/*stylesheet for index.html website, not the wwr*/
+/* 1 the body: Body contains everything visible on the webpage*/
+body {
+/*Section 1: Header*/
+height: 400px; 
+display: grid; 
+grid-template-columns: 1fr 1fr 1fr; 
+grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+grid-gap: 5px; 
+
+ 
+
+.header{
+  display: flex; 
+  justify-self: auto;
+  grid-column: 2/4;
+  grid-row: 1/6;  
+}
+
+@media (max-width: 200px) {
+ .header{ 
+  font-size: 30px; 
+ } 
+}
+
+h1{
+  display: flex; 
+  justify-content: center; 
+}
+section{
+display: block; 
+justify-content: left;
+}
+
+.logo{
+display: grid; 
+width: 300px; 
+height: 300px; ;
+height: auto; 
+grid-row: 1/4;
+grid-column: 1/4;
+}
+
+/*Section 2: Nav*/
+
+#navigation{
+ display: flex;
+  flex-direction: row;
+ justify-content: center; 
+
+   
+ 
+}
+
+nav{
+  display: flex;
+  flex-direction: row;
+ justify-content: center;
+}
+
+ul{
+  display: flex; 
+  gap: 25px; 
+  list-style: none;  
+  padding: 0;
+}
+
+a {
+  color: red; 
+  text-decoration: none; 
+  gap: 20px; 
+}
+
+a:hover{
+  color: blue;
+  text-decoration: underline;
+}
+
+/*Section 3 1/2: Aside */
+
+.side-content{
+  flex-direction: column;
+  display: grid; 
+  grid-template-columns: 200px 1fr;
+  gap: 5px; 
+  justify-self: left;
+  background-color: #72B4CC;
+}
+
+h3{
+  text-decoration: none; 
+  font-weight: bold;
+}
+
+aside{
+  width: 100%;
+  height: 100%;
+  display: flex; 
+  padding: 5px; 
+  border-color: black; 
+  margin: 0 auto; 
+  
+} 
+
+p{
+  font-weight: 100;  
+
+}
+
+/*Section 3: Main */
+
+.main-content{
+  padding: 20px; 
+  grid-column: 2/4;
+  background-color: #EBE4D1;
+ 
+}
+
+main{
+ display: block; 
+ justify-content: right;
+}
+
+h3{
+text-decoration: none;
+font-weight: bold;
+}
+
+p{
+display: flex; 
+}
+
+#blueTable{
+  display: grid; 
+  background-color: #EBE4D1;
+}
+
+/*Section 3 1/2: Aside */
+
+
+/*Section 4: Footer */
+
+footer{
+display: flex; 
+grid-row: 6/6; 
+
+}
+}
+
+
+
+/*
+
+* {
+  margin: 0; 
+  padding: 0;
+}
+
+head{
+  text-align: center; 
+  text-box-edge: 30px; 
+  background-position: -178px; 
+  aspect-ratio: 16/9;
+}
+
+body {
+
+ #wrapper{
+
+    width: 777px;
+    height: 600px; 
+    margin: 0 auto; 
+    border-radius: 20 px; 
+    background-size: cover;
+    background-position-x:-178px;
+    text-align: center;     
+    aspect-ratio: 16/9;
+    background-color: #72B4CC;
+ }
+
+/*These are the top elements displaying links to Home, WWR, ICE, and Final Project 
+on the top of the website*/
+
+/*
+.topnav{ 
+  background-color: #333; 
+  overflow: hidden; 
+}
+
+/*styling links in navbar*/
+/*
+.topnav a{
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 60px; 
+}
+
+/*changing link's color on hover*/
+/*
+.topnav a:hover {
+  background-color: #ddd; 
+  color:black; 
+}
+
+/*adding color to teh active/current link*/
+/*
+.topnav a.active {
+  background-color: #04AA6D;
+  color: white; 
+}
+
+/*dropdown content*/
+/*
+.dropdown{
+  position: relative; 
+  display: inline-block;
+}
+
+/*dropdon content hidden by default*/
+/*
+.dropdown-content{
+display: none;
+position: absolute; 
+background-color: #f1f1f1f1;
+min-width: 160px; 
+box-shadow: 0px 8px 16px 0px rgta(0,0,0,0.2);
+z-index: 1; 
+}
+
+/*Links inside dropdown
+.dropdown-content a{
+  color:black;
+  padding:12px 16px;
+  display: block; 
+}
+
+/*Color change of dropdown links on hover
+.dropdown-content a:hover{
+  background-color: #ddd;
+}
+
+/*show dropdown menu on hover
+.dropdown:hover .dropdown-content{
+  display: block; 
+}
+
+/*change background color of dropdown button when dropdown content is shown
+.dropdown:hover .dropbtn {
+  background-color: #3e8e41;
+} 
+
+#main nav{
+ width: 777px;
+    height: 600px; 
+    margin: 0 auto; 
+    border-radius: 20 px; 
+    background-size: cover;
+    background-position-x:-178px;
+    text-align: center;     
+    aspect-ratio: 16/9; 
+}
+
+ #List-1{
+  display: grid; 
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 10px; 
+  justify-self: 25px; 
+  text-align: center; 
+  aspect-ratio: 16/9;
+ }
+/*side content
+ .aside{
+  display: grid; 
+  flex: 1;
+  padding: 20px;
+  background-color: #72B4CC;
+  border: 2px #C69D56; 
+  border-radius: 10px; 
+ }
+
+header{
+      display: grid; 
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      align-items: center;
+
+      background-color: #396E94;
+      max-width: 1600px;
+      max-height: 200px;
+      padding: 10 px; 
+      margin: 35 px;
+      text-align: center; 
+      justify-self: 30px;      
+}
+
+header{
+  display: grid; 
+  grid-template-columns: 150px auto;
+}
+
+nav{
+  display: flex;
+  justify-content: space-around;
+  display: grid; 
+}
+
+/*Centering Logo vertical and Horizontally
+#logo_link {
+  padding-top: 5px; 
+  justify-self: center;
+  align-self: center;
+}
+
+/*Hero
+#hero {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  margin: -100px;
+}
+
+#hero-box {
+  display: grid;
+  grid-column: 1/4;
+  grid-row: 1/3;
+}
+
+#hero-msg {
+  grid-column: 2/3;
+  grid-row: 1/2;
+  margin-top: 100px; 
+}
+
+#hero-msg h4 {
+  color: white;
+}
+
+#hero-img { 
+  width: 100%;
+}
+
+#hero-box {
+  grid-column: 1/4;
+  grid-row: 1/3;
+  z-index: -1;
+}
+
+tr {
+  display: table-row;
+  vertical-align: inherit;
+  unicode-bidi: isolate;
+  border-color: inherit;
+}
+
+:root { 
+  --primary-color: #72B4CC;
+  --secondary-color: #1F6B79;
+  --accent1-color: #032338;
+  --accent2-color: #C69D56;
+  --accent3-color: #EBE4D1;
+
+}
+
+#images{
+  display: grid; 
+  grid-template-columns: 1fr 1fr 1fr 1fr; 
+  gap: 20px; 
+  column-gap: -10px;
+  justify-content: right; 
+  width: 500px; 
+  justify-self: center;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; 
+  gap: 20px; 
+  column-gap: -10px;
+  justify-content: right; 
+  width: 500px; 
+  justify-self: center;
+  
+}
+/*card and images?
+.card-img, .mountains { 
+  width: 110px;
+   height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.card-img {
+  border: 10px #d9c2a3;
+  transition: transform .5s;
+  box-shadow: 5px 5px 10px #6f7364;
+  width: 110px;
+   height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.card-img:hover {
+  opacity: .6; 
+  transform: scale(1.1);
+}
+
+/*.rivers-card from column lines 2–4 and row lines 2–3
+.rivers-card {
+  width: 110px;
+  height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  /*grid-column: 2/4;
+  grid-row:2/3;*/
+
+/*.camping-card from column lines 5–7 and row lines 2–3
+.camping-card {
+  width: 110px;
+  height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+ /* grid-column:5/7;
+  grid-row:2/3;*/
+
+/*.rapids-card from column lines 8–10 and row lines 2–3
+.rapids-card {
+  width: 110px;
+   height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  grid-column: 8/10;
+  grid-row: 2/3; 
+}
+/*#background from column lines 1–11 and row lines 4–9
+#background {
+  color:#d9c2a3; 
+  width: 110px;
+   height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  grid-column: 1/11;
+  grid-row: 4/9;
+}
+/*.mountains from column lines 2–7 and row lines 5–8
+.mountains {
+  width: 110px;
+  height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  grid-column: 2/7;
+  grid-row: 5/8;
+  box-shadow: 5px 5px 10px #6f7364;
+}
+
+.fire {
+  width: 110px;
+  height: 110px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+/*.msg from column lines 6–10 and row lines 6–7
+.msg {
+  background-color: #6f7364;
+  padding: 35px;
+  grid-column: 6/10;
+  grid-row: 6/7;
+  box-shadow: 5px 5px 10px #6f7364;
+}
+
+/*Adding borders, border radius, and box-sizing 
+.book, .join { 
+  text-decoration: none;
+  font-size: 18 px; 
+  padding: 15px;
+  margin-top: 50px;
+  border-radius: 5px;
+}
+
+@media (max-width: 1024px) {
+  #wrapper {
+  display: block;
+  border: unset; 
+
+  }
+} 
+
+.join {
+  border-radius: 5px; 
+}
+
+.card-img {
+  border: 10px #396E94
+}
+
+main section img {
+  box-sizing: border-box; 
+
+}
+/*wrapper in HTML? 
+.wrapper {
+  display: flex;
+  justify-content: center;
+  background-color:#396E94;
+  margin-top:20px; 
+  padding-top: 20px; 
+}
+
+/* Possibly the Hyperlinks in HTML? 
+}
+nav ul {
+  display:inline; 
+  justify-content: center;  
+  background-color:#396E94; 
+}
+
+/*An attempt to format the hyperlinks so that they are horizontal 
+not vertical and get rid of the bullet points
+
+.no-bullets {
+  list-style-type: none; 
+  padding: 10 px; 
+  margin: 10 px; 
+}
+/*main in HTML *
+.main {
+  text-align: center; 
+}
+
+.flex-container { 
+  display: flex; /* Activates Flexbox layout 
+  justify-content: center;
+  background-color: #f1f1f1;
+}
+
+.item { 
+  background-color: #396E94;
+  color: #ffffff;
+  margin: 10px;
+  padding: 20px;
+}
+
+ul {
+  display: flex; 
+  list-style-type: none;
+  gap: 15px; 
+}
+
+.horiontal-list li {
+  display: inline;
+  margin-right: 15px; 
+}
+
+@font-face {
+  font-family:'Courier New', Courier, monospace; 
+  src: url("../fonts/"); 
+}
+
+#wrapper {
+    border: 5px #396E94;  
+    width: 800px; 
+    background: #ffffff;
+    padding: 20px;
+    /* Margin centering trick 
+    margin: 20 px auto;   
+
+
+@font-face {
+  font-family:'Courier New', Courier, monospace; 
+  src: url("../fonts/"); 
+}
+
+
+#wrapper {
+    border: 5px #396E94;  
+    width: 800px; 
+    background: #ffffff;
+    padding: 20px;
+    /* Margin centering trick 
+    margin: 20 px auto;   
+
+
+header {
+    background: 5px #396E94; 
+    height: 140px; 
+
+
+header img {
+    float: left; 
+}
+}
+
+nav {
+    background-color: #ffffff;
+    border-top: 5px solid #396E94;
+    border-bottom: #396E94; 
+    height: 50px;
+   
+   
+}
+
+nav ul {
+    display: flex; 
+    justify-content: space-evenly; 
+}
+
+nav a {
+  text-decoration: none;
+  width: 100px; 
+  display: flex; 
+  justify-content: center; 
+  font-family: sans-serif; 
+  color: #ffffff; 
+  font-size: 25px;
+
+}
+
+nav a:hover {
+    background-color: blue;
+    color: #396E94; 
+}
+
+
+nav li {
+    display: inline; 
+    border: #396E94 solid 3px; 
+    border-radius: 25%; 
+    align-items: center; 
+    height: 20px;
+    width: 20px;
+    
+    background: #ffffff;    
+
+}
+
+#background {
+  height: 725px    
+  
+}
+
+/*Footer
+footer {
+  background-color: #6f7364;
+  padding: 25px 50px;
+  margin-top: 200px; 
+  display: flex; 
+  justify-content: space-around;
+  align-items: center;
+}
+
+/*Media queries always need to be after all the other CSS. Don't add any CSS after the media query later either.
+@media screen and (max-width: 900px) {
+    #hero, .home-grid {
+        display: block;
+        height: auto;
+    }
+    nav, footer {
+        flex-direction: column;
+    }
+    nav a {
+        display: block;
+        padding: 15px;
+    }
+    #hero {
+        margin-top: 0;
+    }
+    #hero-msg {
+        margin-top: 0;
+    }
+    #hero-msg h4 {
+        display: none;
+    }
+    #hero-msg h1 {
+        color: #6f7364;
+    }
+    .home-title {
+        font-size: 25px;
+    }
+    .rivers-card, .camping-card, .rapids-card { 
+        margin: 50px auto;
+        width: 60%;
+    }
+    #background {
+        display: none;
+    }
+    .mountains, .msg {
+        width: 80%;
+        display: block;
+        margin: 0 auto;
+    }
+    footer {
+        margin-top: 25px;
+    }
+}
+
+
+
